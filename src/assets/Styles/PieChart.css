@@ -1,0 +1,122 @@
+/* ==================
+ * Chart Container
+ * ================== */
+.pie-chart-container {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 0;
+}
+
+/* ==================
+ * Click Label
+ * ================== */
+/* Moved styles from inline to CSS for better management */
+.click-label-container {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  background-color: darkgreen;
+  color: greenyellow;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-align: center;
+  z-index: 10;
+  min-width: 100px;
+  user-select: none;
+  pointer-events: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  /* The label will now fade in and out smoothly */
+  transition: opacity 0.3s ease-in-out;
+}
+
+/* ==================
+ * Legend
+ * ================== */
+.recharts-default-legend {
+  display: flex !important;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.legend-label {
+  background: #fff;
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+.legend-label:hover {
+  background-color: #f0f0f0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.recharts-legend-icon {
+  margin-right: 8px;
+}
+
+/* ==================
+ * Pie Slices (Sectors)
+ * ================== */
+/* * This is the ONLY rule needed for the pie slice animation.
+ * Recharts handles the "pop-out" animation via the `animationDuration` prop.
+ * This CSS handles the smooth application of the drop-shadow filter.
+*/
+.recharts-pie-sector .recharts-sector {
+  /* This transition will apply to the `filter` property set in `renderActiveShape` */
+  transition: filter 0.4s ease-out;
+  cursor: pointer;
+}
+
+.sector-hover {
+  transition: transform 0.3s ease-out, filter 0.3s ease-out;
+  transform-origin: center;
+}
+.sector-hover:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0px 2px 6px rgba(0,0,0,0.3));
+}
+
+/* Hover Label */
+.hover-label-container {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: greenyellow;
+  color: darkgreen;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-align: left;
+  z-index: 10;
+  user-select: none;
+  pointer-events: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.hover-label-category {
+  font-size: 14px;
+  margin: 0;
+}
+
+.hover-label-amount {
+  font-size: 16px;
+  margin: 2px 0;
+}
+
+.hover-label-percentage {
+  font-size: 12px;
+  margin: 0;
+  opacity: 0.85;
+}

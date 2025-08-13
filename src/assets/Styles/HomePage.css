@@ -1,0 +1,71 @@
+/* ========================
+   General App Styles
+   ======================== */
+
+.app {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 97vh; /* Ensure app takes full viewport height */
+    font-family: 'Inter', sans-serif; /* Use Inter font */
+}
+
+/* ========================
+   Main Content Layout
+   ======================== */
+
+.main-content-wrapper {
+    display: flex;
+    height: 82vh;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch; /* Corrects the height issue for left/right sections */
+    padding: 20px;
+    gap: 20px; /* Using the larger gap for better spacing */
+    flex-grow: 1; /* Allows this wrapper to take up available vertical space */
+    /* Removed height: 80vh; to allow content to dictate height and for align-items: stretch to work properly */
+}
+
+.left-section {
+    flex: 1; /* Allows left section to grow and shrink */
+    min-width: 250px;
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Consistent gap with right section */
+    padding: 15px; /* Consistent padding */
+    border-radius: 12px;
+    background-color: green;
+    box-shadow:
+        3px 3px 0px rgba(0, 0, 0),
+        6px 6px 4px rgba(0, 0, 0, 0.6);
+}
+
+.right-section {
+    flex: 2; /* Allows right section to grow more than left */
+    min-width: 300px;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Consistent gap */
+}
+
+.info-sec {
+    flex: 1; /* Both info-sec and pie-sec now have the same flex value */
+    background-color: rgb(74, 174, 74);
+    border-radius: 12px; /* Added from HomePages.css */
+    box-shadow:
+        3px 3px 0px rgba(0, 0, 0),
+        6px 6px 4px rgba(0, 0, 0, 0.6);
+}
+
+.pie-sec {
+    flex: 1; /* Both info-sec and pie-sec now have the same flex value */
+    background-color: rgb(44, 91, 44);
+    border-radius: 12px; /* Added from HomePages.css */
+    box-shadow:
+        3px 3px 0px rgba(0, 0, 0),
+        6px 6px 4px rgba(0, 0, 0, 0.6);
+}

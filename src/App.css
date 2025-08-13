@@ -1,0 +1,43 @@
+.app-container {
+  margin: 0;
+  padding: 0;
+}
+
+.header{
+  height: 48px;
+  padding: 12px;
+}
+
+#logo{
+  height: 48px;
+  width: 48px;
+  border-radius: 8px;
+  /* Double Shadow for 3D and regular shadow */
+  box-shadow:
+    3px 3px 0px rgba(0, 0, 0),   /* First shadow: creates a sharp, dark edge for 3D */
+    6px 6px 4px rgba(0, 0, 0, 0.6)/* Second shadow: extends the 3D depth */;
+}
+
+.main{
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.up-con{
+  background-color: rgb(0, 158, 0);
+  color: white;
+  font-size: 18px;
+  padding: 24px;
+  border-radius: 8px;
+  /* Double Shadow for 3D and regular shadow */
+  box-shadow:
+    3px 3px 0px rgba(0, 0, 0),   /* First shadow: creates a sharp, dark edge for 3D */
+    6px 6px 4px rgba(0, 0, 0, 0.6)/* Second shadow: extends the 3D depth */;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+}

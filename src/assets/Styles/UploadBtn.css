@@ -1,0 +1,28 @@
+#upload-btn {
+    background-color: #023E10;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    width: 32px;
+    height: 32px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 2px 2px 0 #000000;
+    transition: all 0.2s ease; /* I've also made the transition faster for a snappier feel */
+}
+
+/* Correctly targets the button when you hover over it */
+#upload-btn:hover {
+    box-shadow: 1px 1px 0 #000000;
+    transform: translate(1px, 1px);
+}
+
+/* This is the new part for the "click" effect */
+#upload-btn:active {
+    box-shadow: none; /* This removes the shadow to simulate being pressed down */
+    transform: translate(2px, 2px); /* This moves the button to the exact spot where the original shadow was, creating a flush "click" effect */
+}

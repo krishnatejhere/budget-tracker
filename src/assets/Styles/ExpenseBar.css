@@ -1,0 +1,28 @@
+.expense-container {
+    margin: 0;
+    border-radius: 8px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* center horizontally */
+    justify-content: center; /* center vertically */
+    padding: 8px 0;
+}
+
+.expense-bar {
+    width: 95%;
+    height: 580px; /* fixed height */
+    border-radius: 16px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    /* Hide scrollbar */
+    scrollbar-width: none;          /* Firefox */
+    -ms-overflow-style: none;       /* IE */
+}
+.expense-bar::-webkit-scrollbar {
+    display: none;                  /* Chrome/Safari */
+}
